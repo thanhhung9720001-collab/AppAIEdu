@@ -1,0 +1,7 @@
+{
+  "name": "AIEdu - FPT Poly Companion",
+  "description": "An AI companion for FPT Polytechnic students to handle knowledge overload, debug code socratically, and align learning with career trends.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
